@@ -1,0 +1,78 @@
+name: Bug report
+description: Report a bug or rough edge in Nokbot
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping test Nokbot!
+        **Security vulnerabilities:** please do **not** open a public issue — write to peculialorg@gmail.com.
+        **Privacy:** never paste tokens, API keys, vault passwords, or raw `~/.nokbot/threads/<id>/` files (they contain your prompts and file paths).
+
+  - type: input
+    id: version
+    attributes:
+      label: Nokbot version
+      description: The desktop app's version (Settings › System).
+      placeholder: "e.g. 0.56.0"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: surface
+    attributes:
+      label: Where did this happen?
+      options:
+        - Desktop app (Windows / macOS / Linux)
+        - CLI / Local web app (`nokbot ui`)
+        - Website
+        - Sandbox / Remote computer
+    validations:
+      required: true
+
+  - type: dropdown
+    id: os
+    attributes:
+      label: Operating system
+      options:
+        - Windows
+        - macOS
+        - Linux
+        - Phone / Mobile browser (iOS / Android)
+    validations:
+      required: true
+
+  - type: input
+    id: agent
+    attributes:
+      label: Coding agent / harness (if relevant)
+      placeholder: "e.g. Claude Code, Codex, Gemini CLI, OpenCode, Grok, Antigravity"
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: What did you do right before the problem happened?
+      placeholder: |
+        1. Open ...
+        2. Click ...
+        3. See error
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+      description: What did you expect to happen?
+    validations:
+      required: true
+
+  - type: textarea
+    id: actual
+    attributes:
+      label: What actually happened
+      description: Paste any error message, console output, or attach screenshots (redact any secrets or personal paths).
+    validations:
+      required: true

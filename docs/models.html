@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en" data-static-meta>
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https:; font-src 'self' data:; media-src 'self' blob: data:; connect-src 'self'; frame-src 'self'; worker-src 'self' blob:; manifest-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#090909" data-dark="#090909" data-light="#f3f4f7" />
+    <script src="../theme-init.js"></script>
+    <meta name="description" content="How the model picker is filled, what Antigravity replaced, and what to know about the Grok agent." />
+    <link rel="icon" href="../favicon.png" type="image/png" />
+    <link rel="canonical" href="https://peculial.github.io/nokbot/docs/models" />
+    <title>Models and Grok · Nokbot docs</title>
+    <script type="module" crossorigin src="../assets/uiLanguages-CdCJ1tCm.js"></script>
+    <script type="module" crossorigin src="../assets/styles-BmBpZOCg.js"></script>
+    <script type="module" crossorigin src="../assets/brand-CI3F1ffr.js"></script>
+    <script type="module" crossorigin src="../assets/SiteFooter-DoMnL0x4.js"></script>
+    <script type="module" crossorigin src="../assets/docs-entry-BO4X_wol.js"></script>
+    <link rel="stylesheet" crossorigin href="../assets/styles-CxAP8WaN.css">
+    <link rel="stylesheet" crossorigin href="../assets/SiteFooter-rjB0ETip.css">
+    <link rel="stylesheet" crossorigin href="../assets/docs-entry-CEj4gObq.css">
+  </head>
+  <body class="launch-site docs-site" data-base="../">
+    <a class="skip-link" href="#main">Skip to the text</a>
+    <div id="site-header"></div>
+    <div class="docs-layout">
+      <button class="docs-menu-button" type="button" aria-expanded="false" aria-controls="docs-sidebar">Menu</button>
+      <aside class="docs-sidebar" id="docs-sidebar" aria-label="Docs">
+        <div id="docs-search"></div>
+        <nav aria-label="Docs pages"><section><h2>Getting started</h2><ul><li><a href="./">What Nokbot is</a></li><li><a href="install.html">Install</a></li><li><a href="open-the-app.html">Open the app</a></li><li><a href="first-bot.html">Your first bot</a></li></ul></section><section><h2>Working with bots</h2><ul><li><a href="teams-and-groups.html">Teams, groups and projects</a></li><li><a href="harnesses.html">Agents and how to set them up</a></li><li><a href="approvals.html">Approvals and secrets</a></li><li><a href="watch-and-take-over.html">Watch and take over</a></li><li><a href="fan-out.html">Fan one job out</a></li><li><a href="models.html" aria-current="page">Models and Grok</a></li></ul></section><section><h2>Computers</h2><ul><li><a href="computers.html">Computers</a></li><li><a href="sandboxes.html">Sandboxes</a></li></ul></section><section><h2>Everywhere</h2><ul><li><a href="phone.html">Your phone</a></li><li><a href="terminal.html">The terminal</a></li></ul></section><section><h2>Connectors</h2><ul><li><a href="github.html">GitHub</a></li><li><a href="google-drive.html">Google Drive</a></li></ul></section><section><h2>Help</h2><ul><li><a href="troubleshooting.html">Troubleshooting</a></li></ul></section></nav>
+      </aside>
+      <main id="main" class="docs-main" tabindex="-1" data-source="models.md">
+        <article class="docs-article">
+<h1>Models and Grok</h1>
+<p>Antigravity (<code>agy</code>) replaced Gemini CLI, which Google stopped serving for most accounts: bots, presets, workflows and schedules saved with Gemini now run on Antigravity and start a fresh conversation. Its picker lists what <code>agy models</code> says your account can use.</p>
+<p>The model picker lists every model each agent can run (Claude, OpenAI, Gemini and Grok), grouped as <strong>Latest</strong>, current models and <strong>Older</strong>. Once a day Nokbot reads the public list at models.dev and adds new models marked <strong>New</strong> (<strong>Settings › System › Check for new models daily</strong>; off, it never contacts it). The same check reads OpenCode Zen's public list of free models, shown in OpenCode's pickers as <strong>Free for a limited time</strong>; one your computer's OpenCode doesn't know yet is greyed out until you run <code>opencode models --refresh</code> or update OpenCode. <code>npm run build &amp;&amp; npm run models:seed</code> refreshes the bundled list by hand.</p>
+<p><strong>Grok</strong> is an agent next to the others. It was written without a <code>grok</code> CLI or xAI account to test against, so it is marked untested; it needs <code>XAI_API_KEY</code> on the computer. Grok also works through OpenCode's <code>xai/</code> provider when OpenCode has it set up, which is the route other people have tested.</p>
+        </article>
+        <nav class="docs-pager" aria-label="Previous and next page"><a class="prev" rel="prev" href="fan-out.html"><span>Previous</span>Fan one job out</a><a class="next" rel="next" href="computers.html"><span>Next</span>Computers</a></nav>
+      </main>
+      
+    </div>
+    <div id="site-footer"></div>
+  </body>
+</html>

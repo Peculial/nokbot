@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en" data-static-meta>
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https:; font-src 'self' data:; media-src 'self' blob: data:; connect-src 'self'; frame-src 'self'; worker-src 'self' blob:; manifest-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#090909" data-dark="#090909" data-light="#f3f4f7" />
+    <script src="../theme-init.js"></script>
+    <meta name="description" content="Download the Nokbot app for macOS, Windows or Linux, and open it the first time." />
+    <link rel="icon" href="../favicon.png" type="image/png" />
+    <link rel="canonical" href="https://peculial.github.io/nokbot/docs/install" />
+    <title>Install · Nokbot docs</title>
+    <script type="module" crossorigin src="../assets/uiLanguages-CdCJ1tCm.js"></script>
+    <script type="module" crossorigin src="../assets/styles-BmBpZOCg.js"></script>
+    <script type="module" crossorigin src="../assets/brand-CI3F1ffr.js"></script>
+    <script type="module" crossorigin src="../assets/SiteFooter-DoMnL0x4.js"></script>
+    <script type="module" crossorigin src="../assets/docs-entry-BO4X_wol.js"></script>
+    <link rel="stylesheet" crossorigin href="../assets/styles-CxAP8WaN.css">
+    <link rel="stylesheet" crossorigin href="../assets/SiteFooter-rjB0ETip.css">
+    <link rel="stylesheet" crossorigin href="../assets/docs-entry-CEj4gObq.css">
+  </head>
+  <body class="launch-site docs-site" data-base="../">
+    <a class="skip-link" href="#main">Skip to the text</a>
+    <div id="site-header"></div>
+    <div class="docs-layout">
+      <button class="docs-menu-button" type="button" aria-expanded="false" aria-controls="docs-sidebar">Menu</button>
+      <aside class="docs-sidebar" id="docs-sidebar" aria-label="Docs">
+        <div id="docs-search"></div>
+        <nav aria-label="Docs pages"><section><h2>Getting started</h2><ul><li><a href="./">What Nokbot is</a></li><li><a href="install.html" aria-current="page">Install</a></li><li><a href="open-the-app.html">Open the app</a></li><li><a href="first-bot.html">Your first bot</a></li></ul></section><section><h2>Working with bots</h2><ul><li><a href="teams-and-groups.html">Teams, groups and projects</a></li><li><a href="harnesses.html">Agents and how to set them up</a></li><li><a href="approvals.html">Approvals and secrets</a></li><li><a href="watch-and-take-over.html">Watch and take over</a></li><li><a href="fan-out.html">Fan one job out</a></li><li><a href="models.html">Models and Grok</a></li></ul></section><section><h2>Computers</h2><ul><li><a href="computers.html">Computers</a></li><li><a href="sandboxes.html">Sandboxes</a></li></ul></section><section><h2>Everywhere</h2><ul><li><a href="phone.html">Your phone</a></li><li><a href="terminal.html">The terminal</a></li></ul></section><section><h2>Connectors</h2><ul><li><a href="github.html">GitHub</a></li><li><a href="google-drive.html">Google Drive</a></li></ul></section><section><h2>Help</h2><ul><li><a href="troubleshooting.html">Troubleshooting</a></li></ul></section></nav>
+      </aside>
+      <main id="main" class="docs-main" tabindex="-1" data-source="install.md">
+        <article class="docs-article">
+<h1>Install</h1>
+<h2 id="the-app">The app <a class="anchor" href="#the-app" aria-label="Link to this section">#</a></h2>
+<p>Download the installer from the <a href="https://github.com/Peculial/nokbot/releases/latest" rel="noopener noreferrer">latest release</a>. It brings everything Nokbot itself needs.</p>
+<p>The beta isn't signed yet, so your system warns you the first time:</p>
+<ul><li><strong>macOS:</strong> open the <code>.dmg</code> and drag Nokbot to Applications. Open it once, then go to <strong>System Settings › Privacy &amp; Security</strong> and click <strong>Open Anyway</strong>.</li><li><strong>Windows:</strong> run the setup <code>.exe</code>. If SmartScreen stops it, choose <strong>More info › Run anyway</strong>. Bots on this computer need Git for Windows (<code>winget install Git.Git</code>).</li><li><strong>Linux:</strong> make the <code>.AppImage</code> executable (<code>chmod +x Nokbot*.AppImage</code>) and run it, or install the <code>.deb</code>.</li></ul>
+<h2 id="an-agent">An agent <a class="anchor" href="#an-agent" aria-label="Link to this section">#</a></h2>
+<p>You also need an agent to run, signed in with your own account. Claude Code is the best-tested one:</p>
+<pre><code class="language-sh">claude --version</code></pre>
+<p>If it is missing, Nokbot offers to install it when you start your first bot.</p>
+<h2 id="the-nokbot-command">The nokbot command <a class="anchor" href="#the-nokbot-command" aria-label="Link to this section">#</a></h2>
+<p>Some pages use the <code>nokbot</code> command in a terminal, for example to open Nokbot on your phone. It isn't published yet; the app works without it.</p>
+        </article>
+        <nav class="docs-pager" aria-label="Previous and next page"><a class="prev" rel="prev" href="./"><span>Previous</span>What Nokbot is</a><a class="next" rel="next" href="open-the-app.html"><span>Next</span>Open the app</a></nav>
+      </main>
+      <nav class="docs-toc" aria-label="On this page"><h2>On this page</h2><ul><li class="level-2"><a href="#the-app">The app</a></li><li class="level-2"><a href="#an-agent">An agent</a></li><li class="level-2"><a href="#the-nokbot-command">The nokbot command</a></li></ul></nav>
+    </div>
+    <div id="site-footer"></div>
+  </body>
+</html>

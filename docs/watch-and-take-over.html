@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en" data-static-meta>
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https:; font-src 'self' data:; media-src 'self' blob: data:; connect-src 'self'; frame-src 'self'; worker-src 'self' blob:; manifest-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#090909" data-dark="#090909" data-light="#f3f4f7" />
+    <script src="../theme-init.js"></script>
+    <meta name="description" content="See a bot work on its computer, then take over the screen yourself and give it back." />
+    <link rel="icon" href="../favicon.png" type="image/png" />
+    <link rel="canonical" href="https://peculial.github.io/nokbot/docs/watch-and-take-over" />
+    <title>Watch and take over · Nokbot docs</title>
+    <script type="module" crossorigin src="../assets/uiLanguages-CdCJ1tCm.js"></script>
+    <script type="module" crossorigin src="../assets/styles-BmBpZOCg.js"></script>
+    <script type="module" crossorigin src="../assets/brand-CI3F1ffr.js"></script>
+    <script type="module" crossorigin src="../assets/SiteFooter-DoMnL0x4.js"></script>
+    <script type="module" crossorigin src="../assets/docs-entry-BO4X_wol.js"></script>
+    <link rel="stylesheet" crossorigin href="../assets/styles-CxAP8WaN.css">
+    <link rel="stylesheet" crossorigin href="../assets/SiteFooter-rjB0ETip.css">
+    <link rel="stylesheet" crossorigin href="../assets/docs-entry-CEj4gObq.css">
+  </head>
+  <body class="launch-site docs-site" data-base="../">
+    <a class="skip-link" href="#main">Skip to the text</a>
+    <div id="site-header"></div>
+    <div class="docs-layout">
+      <button class="docs-menu-button" type="button" aria-expanded="false" aria-controls="docs-sidebar">Menu</button>
+      <aside class="docs-sidebar" id="docs-sidebar" aria-label="Docs">
+        <div id="docs-search"></div>
+        <nav aria-label="Docs pages"><section><h2>Getting started</h2><ul><li><a href="./">What Nokbot is</a></li><li><a href="install.html">Install</a></li><li><a href="open-the-app.html">Open the app</a></li><li><a href="first-bot.html">Your first bot</a></li></ul></section><section><h2>Working with bots</h2><ul><li><a href="teams-and-groups.html">Teams, groups and projects</a></li><li><a href="harnesses.html">Agents and how to set them up</a></li><li><a href="approvals.html">Approvals and secrets</a></li><li><a href="watch-and-take-over.html" aria-current="page">Watch and take over</a></li><li><a href="fan-out.html">Fan one job out</a></li><li><a href="models.html">Models and Grok</a></li></ul></section><section><h2>Computers</h2><ul><li><a href="computers.html">Computers</a></li><li><a href="sandboxes.html">Sandboxes</a></li></ul></section><section><h2>Everywhere</h2><ul><li><a href="phone.html">Your phone</a></li><li><a href="terminal.html">The terminal</a></li></ul></section><section><h2>Connectors</h2><ul><li><a href="github.html">GitHub</a></li><li><a href="google-drive.html">Google Drive</a></li></ul></section><section><h2>Help</h2><ul><li><a href="troubleshooting.html">Troubleshooting</a></li></ul></section></nav>
+      </aside>
+      <main id="main" class="docs-main" tabindex="-1" data-source="watch-and-take-over.md">
+        <article class="docs-article">
+<h1>Watch and take over</h1>
+<h2 id="watch-it-work">Watch it work <a class="anchor" href="#watch-it-work" aria-label="Link to this section">#</a></h2>
+<p>Every thread is a chat, with the agent's computer live beside it.</p>
+<ul><li><strong>Ran 5 tools · 21s</strong> rows expand to show each tool call and what it touched.</li><li>The <strong>gecko</strong> shows the bot's state. It looks around when idle, sparkles and scurries while working, smiles when done, gets dizzy when stuck, and falls asleep when closed.</li><li>The <strong>live screen</strong> follows whichever computer the agent is actually using. The green-rimmed pointer is the agent's, and a ripple shows each click.</li><li><strong>Pause</strong> stops the current turn. Send another message to carry on.</li><li>The <strong>ⓘ</strong> button switches the right side to details: model, permissions, cost and work folder.</li><li>In the details, <strong>click the bot's avatar</strong> to change its look: pick a tab (<strong>Color</strong>, <strong>Eyes</strong>, <strong>Mouth</strong> or <strong>Extra</strong>) to see every option drawn on your bot, and click one to choose it. <strong>Randomize</strong> rolls a new look. Every bot starts with its own look, and <strong>Reset</strong> brings it back.</li></ul>
+<h2 id="take-over">Take over <a class="anchor" href="#take-over" aria-label="Link to this section">#</a></h2>
+<p>Click the screen, or <strong>Take over</strong>, to open the full viewer. Taking over <strong>stops</strong> the bot working on that screen (and any other bot that shares it, such as every bot that uses the sandbox's Browser) and holds new turns there until you give the screen back. A stopped bot shows &quot;Paused: you took over&quot;, not a failure.</p>
+<p>Click, scroll, drag and type straight into the computer. Accents and symbols type, paste works, and Shift+Tab, F-keys and AltGr work.</p>
+<ul><li><strong>Type a password</strong> opens a box for a password: it is typed on the screen, never shown to the bot, and Nokbot never presses Enter for you. Click the password field on the screen first.</li><li><strong>Give back control</strong> closes the viewer and the bot carries on: it gets a new turn that says you gave the screen back, and looks again before acting. <strong>Keep … paused</strong> gives the screen back without that. Shift+Esc, collapsing and clicking outside the viewer also give it back (and ask first when a bot is paused). Plain Esc goes to the remote computer, so you can still close its pop-ups.</li><li>If the browser tab with the viewer closes, the hold ends after 20 seconds and the bots stay paused, because a password may still be on the screen. Their chat shows <strong>Continue</strong> (also after <strong>Keep … paused</strong>) to carry on.</li><li><strong>Record</strong> saves a <code>.webm</code> video of the screen. It keeps recording if you collapse the viewer.</li><li>Take-over works on sandbox and SSH computers with a screen, and only from this computer's own app: not from a phone or through the cloud.</li></ul>
+<p>When a bot reaches a login, it can stop and ask: a card appears in its chat with what to do, <strong>Take over</strong> and <strong>Skip</strong>. Check the address on the screen before you type a password. When you give the screen back, the bot checks it worked and carries on.</p>
+        </article>
+        <nav class="docs-pager" aria-label="Previous and next page"><a class="prev" rel="prev" href="approvals.html"><span>Previous</span>Approvals and secrets</a><a class="next" rel="next" href="fan-out.html"><span>Next</span>Fan one job out</a></nav>
+      </main>
+      <nav class="docs-toc" aria-label="On this page"><h2>On this page</h2><ul><li class="level-2"><a href="#watch-it-work">Watch it work</a></li><li class="level-2"><a href="#take-over">Take over</a></li></ul></nav>
+    </div>
+    <div id="site-footer"></div>
+  </body>
+</html>

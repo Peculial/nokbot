@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://peculial.github.io/nokbot/sitemap.xml

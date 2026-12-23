@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en" data-static-meta>
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https:; font-src 'self' data:; media-src 'self' blob: data:; connect-src 'self'; frame-src 'self'; worker-src 'self' blob:; manifest-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#090909" data-dark="#090909" data-light="#f3f4f7" />
+    <script src="../theme-init.js"></script>
+    <meta name="description" content="Create a new, empty Linux computer on this device in about 20 seconds, and log agents in on it." />
+    <link rel="icon" href="../favicon.png" type="image/png" />
+    <link rel="canonical" href="https://peculial.github.io/nokbot/docs/sandboxes" />
+    <title>Sandboxes · Nokbot docs</title>
+    <script type="module" crossorigin src="../assets/uiLanguages-CdCJ1tCm.js"></script>
+    <script type="module" crossorigin src="../assets/styles-BmBpZOCg.js"></script>
+    <script type="module" crossorigin src="../assets/brand-CI3F1ffr.js"></script>
+    <script type="module" crossorigin src="../assets/SiteFooter-DoMnL0x4.js"></script>
+    <script type="module" crossorigin src="../assets/docs-entry-BO4X_wol.js"></script>
+    <link rel="stylesheet" crossorigin href="../assets/styles-CxAP8WaN.css">
+    <link rel="stylesheet" crossorigin href="../assets/SiteFooter-rjB0ETip.css">
+    <link rel="stylesheet" crossorigin href="../assets/docs-entry-CEj4gObq.css">
+  </head>
+  <body class="launch-site docs-site" data-base="../">
+    <a class="skip-link" href="#main">Skip to the text</a>
+    <div id="site-header"></div>
+    <div class="docs-layout">
+      <button class="docs-menu-button" type="button" aria-expanded="false" aria-controls="docs-sidebar">Menu</button>
+      <aside class="docs-sidebar" id="docs-sidebar" aria-label="Docs">
+        <div id="docs-search"></div>
+        <nav aria-label="Docs pages"><section><h2>Getting started</h2><ul><li><a href="./">What Nokbot is</a></li><li><a href="install.html">Install</a></li><li><a href="open-the-app.html">Open the app</a></li><li><a href="first-bot.html">Your first bot</a></li></ul></section><section><h2>Working with bots</h2><ul><li><a href="teams-and-groups.html">Teams, groups and projects</a></li><li><a href="harnesses.html">Agents and how to set them up</a></li><li><a href="approvals.html">Approvals and secrets</a></li><li><a href="watch-and-take-over.html">Watch and take over</a></li><li><a href="fan-out.html">Fan one job out</a></li><li><a href="models.html">Models and Grok</a></li></ul></section><section><h2>Computers</h2><ul><li><a href="computers.html">Computers</a></li><li><a href="sandboxes.html" aria-current="page">Sandboxes</a></li></ul></section><section><h2>Everywhere</h2><ul><li><a href="phone.html">Your phone</a></li><li><a href="terminal.html">The terminal</a></li></ul></section><section><h2>Connectors</h2><ul><li><a href="github.html">GitHub</a></li><li><a href="google-drive.html">Google Drive</a></li></ul></section><section><h2>Help</h2><ul><li><a href="troubleshooting.html">Troubleshooting</a></li></ul></section></nav>
+      </aside>
+      <main id="main" class="docs-main" tabindex="-1" data-source="sandboxes.md">
+        <article class="docs-article">
+<h1>Sandboxes</h1>
+<h2 id="create-a-sandbox">Create a sandbox <a class="anchor" href="#create-a-sandbox" aria-label="Link to this section">#</a></h2>
+<p><strong>Create a sandbox</strong> makes a new, empty Linux computer on this device in about 20 seconds, with the agents you tick under <strong>Agents to install in it</strong> already installed. Bots can do anything inside it without touching your files. It uses Apple's <code>container</code> tool on a Mac, or Docker/Podman on Windows and Linux:</p>
+<pre><code class="language-sh">brew install container &amp;&amp; container system start   # once, on a Mac
+winget install Docker.DockerDesktop                 # once, on Windows</code></pre>
+<p>Then fill in <strong>Name the sandbox</strong> and press <strong>Create sandbox</strong>. When it's ready it appears under <strong>Your computers</strong>. The CLI does the same:</p>
+<pre><code class="language-sh">nokbot sandbox create dev</code></pre>
+<h2 id="logging-agents-in-on-sandboxes">Logging agents in on sandboxes <a class="anchor" href="#logging-agents-in-on-sandboxes" aria-label="Link to this section">#</a></h2>
+<p>A sandbox forwards the agent's login from your Mac. For Claude Code with a subscription:</p>
+<pre><code class="language-sh">claude setup-token                                 # prints a long-lived token
+nokbot secrets set CLAUDE_CODE_OAUTH_TOKEN     # paste it; it's stored in the macOS Keychain</code></pre>
+        </article>
+        <nav class="docs-pager" aria-label="Previous and next page"><a class="prev" rel="prev" href="computers.html"><span>Previous</span>Computers</a><a class="next" rel="next" href="phone.html"><span>Next</span>Your phone</a></nav>
+      </main>
+      <nav class="docs-toc" aria-label="On this page"><h2>On this page</h2><ul><li class="level-2"><a href="#create-a-sandbox">Create a sandbox</a></li><li class="level-2"><a href="#logging-agents-in-on-sandboxes">Logging agents in on sandboxes</a></li></ul></nav>
+    </div>
+    <div id="site-footer"></div>
+  </body>
+</html>

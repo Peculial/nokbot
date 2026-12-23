@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en" data-static-meta>
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https:; font-src 'self' data:; media-src 'self' blob: data:; connect-src 'self'; frame-src 'self'; worker-src 'self' blob:; manifest-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#090909" data-dark="#090909" data-light="#f3f4f7" />
+    <script src="../theme-init.js"></script>
+    <meta name="description" content="Group bots into teams, talk to a whole group at once, and see them on the 3D or 2D board." />
+    <link rel="icon" href="../favicon.png" type="image/png" />
+    <link rel="canonical" href="https://peculial.github.io/nokbot/docs/teams-and-groups" />
+    <title>Teams, groups and projects · Nokbot docs</title>
+    <script type="module" crossorigin src="../assets/uiLanguages-CdCJ1tCm.js"></script>
+    <script type="module" crossorigin src="../assets/styles-BmBpZOCg.js"></script>
+    <script type="module" crossorigin src="../assets/brand-CI3F1ffr.js"></script>
+    <script type="module" crossorigin src="../assets/SiteFooter-DoMnL0x4.js"></script>
+    <script type="module" crossorigin src="../assets/docs-entry-BO4X_wol.js"></script>
+    <link rel="stylesheet" crossorigin href="../assets/styles-CxAP8WaN.css">
+    <link rel="stylesheet" crossorigin href="../assets/SiteFooter-rjB0ETip.css">
+    <link rel="stylesheet" crossorigin href="../assets/docs-entry-CEj4gObq.css">
+  </head>
+  <body class="launch-site docs-site" data-base="../">
+    <a class="skip-link" href="#main">Skip to the text</a>
+    <div id="site-header"></div>
+    <div class="docs-layout">
+      <button class="docs-menu-button" type="button" aria-expanded="false" aria-controls="docs-sidebar">Menu</button>
+      <aside class="docs-sidebar" id="docs-sidebar" aria-label="Docs">
+        <div id="docs-search"></div>
+        <nav aria-label="Docs pages"><section><h2>Getting started</h2><ul><li><a href="./">What Nokbot is</a></li><li><a href="install.html">Install</a></li><li><a href="open-the-app.html">Open the app</a></li><li><a href="first-bot.html">Your first bot</a></li></ul></section><section><h2>Working with bots</h2><ul><li><a href="teams-and-groups.html" aria-current="page">Teams, groups and projects</a></li><li><a href="harnesses.html">Agents and how to set them up</a></li><li><a href="approvals.html">Approvals and secrets</a></li><li><a href="watch-and-take-over.html">Watch and take over</a></li><li><a href="fan-out.html">Fan one job out</a></li><li><a href="models.html">Models and Grok</a></li></ul></section><section><h2>Computers</h2><ul><li><a href="computers.html">Computers</a></li><li><a href="sandboxes.html">Sandboxes</a></li></ul></section><section><h2>Everywhere</h2><ul><li><a href="phone.html">Your phone</a></li><li><a href="terminal.html">The terminal</a></li></ul></section><section><h2>Connectors</h2><ul><li><a href="github.html">GitHub</a></li><li><a href="google-drive.html">Google Drive</a></li></ul></section><section><h2>Help</h2><ul><li><a href="troubleshooting.html">Troubleshooting</a></li></ul></section></nav>
+      </aside>
+      <main id="main" class="docs-main" tabindex="-1" data-source="teams-and-groups.md">
+        <article class="docs-article">
+<h1>Teams, groups and projects</h1>
+<h2 id="teams">Teams <a class="anchor" href="#teams" aria-label="Link to this section">#</a></h2>
+<p><strong>Teams</strong> group bots. Under the Orchestrate header, <strong>New team</strong> creates one. Every bot card then has a team menu: pick a team to put the bot in it, or <strong>No team</strong> to take it out. A bot is in one team at most. Click a team's chip to see only its bots, in 3D; <strong>No team</strong> shows the rest. With a team selected, <strong>Rename</strong> and the trash button manage it. Deleting a team doesn't touch its bots. Teams are saved in <code>~/.nokbot/teams.json</code>.</p>
+<h2 id="group-chats">Group chats <a class="anchor" href="#group-chats" aria-label="Link to this section">#</a></h2>
+<p><strong>Group chats.</strong> Click a group in the bot list to talk to all of it. A message there is <strong>one job for the whole group</strong>, not a copy for every bot: the group's <strong>lead</strong> (Group details › Working together, or the first bot that can lead) gets it, splits the work and gives each teammate a part with a task; the bots message each other only when they need to (to agree on a name, file or interface, to ask something, or to say a part is ready), and the lead answers you once, after all of them have answered. Everyone works in the group's <strong>shared folder</strong> (Group details; without one, the lead's own). The line above the box says who will get what you are writing, and the chat shows the job as <strong>one card from the lead</strong>: its plan and one list of the tasks. Open a row to read the task, what that bot is doing now, and its reply; a row that failed or waits for your OK starts open. What the bots wrote to each other is folded under <strong>Team talk</strong>, and the lead's in-between notes under <strong>Updates</strong>. The tasks of the newest job also stay above the message box as you scroll (click one to jump to it), and the sidebar's <strong>Workspaces</strong> view lists them for every group.</p>
+<ul><li><strong>No <code>@</code></strong> (or <code>@all</code>): the whole group, led by the lead.</li><li><strong><code>@name</code></strong>: only that bot, which works alone and is told so.</li><li><strong><code>@a @b</code></strong>: just those bots work on it together (the group's lead if it is named, else the first named leads); the others are left out and the bots can't give them tasks. There is no way to name a bot out: name the ones you want.</li><li><strong>Replying to a bot's message</strong> goes to that bot alone. Names without an <code>@</code> route nothing; an <code>@word</code> that is no bot of the group (outside code in backticks) is refused before it is sent. Typing <code>@</code> lists the group's bots.</li><li>A bot set to <strong>work alone</strong> (Options) can't lead or take tasks; Group details says so and can turn it off. The shell agent never works with others.</li><li>A busy lead takes the message when it is free. Bots can send each other up to 16 tasks and replies in a row on one job (6 outside groups). A lead can give 3 tasks per reply, so a big group takes a second round.</li></ul>
+<h2 id="projects">Projects <a class="anchor" href="#projects" aria-label="Link to this section">#</a></h2>
+<p><strong>Projects</strong> group bots by where they work. Bots started with the same work dir (under <strong>Options</strong>) on the same computer share a project, named after the folder. Click a project's chip to see only its bots; it combines with the team filter. <strong>No project</strong> shows bots in their own default work dir.</p>
+<h2 id="the-3d-and-2d-board">The 3D and 2D board <a class="anchor" href="#the-3d-and-2d-board" aria-label="Link to this section">#</a></h2>
+<p><strong>3D</strong> in the Orchestrate dock opens a quiet board: each team is a flat tray with its colour on a small tab, each live bot is its own avatar (Core by default) with its lid and eyes showing what it is doing, and a thin line joins bots that send each other tasks. A ring on the floor shows work (amber, turning) or trouble (red). The status line at the top counts bots by state; click one to jump to it. Drag bots onto a tray to move them, click to open details, or right-click to edit a bot or colour a team. Drag the floor to orbit, scroll to zoom, switch to the top view with the rotate button, and use the fit/zoom buttons or the keyboard (arrows, +, - and 0). <strong>2D</strong> is the same board from above and works on a phone.</p>
+        </article>
+        <nav class="docs-pager" aria-label="Previous and next page"><a class="prev" rel="prev" href="first-bot.html"><span>Previous</span>Your first bot</a><a class="next" rel="next" href="harnesses.html"><span>Next</span>Agents and how to set them up</a></nav>
+      </main>
+      <nav class="docs-toc" aria-label="On this page"><h2>On this page</h2><ul><li class="level-2"><a href="#teams">Teams</a></li><li class="level-2"><a href="#group-chats">Group chats</a></li><li class="level-2"><a href="#projects">Projects</a></li><li class="level-2"><a href="#the-3d-and-2d-board">The 3D and 2D board</a></li></ul></nav>
+    </div>
+    <div id="site-footer"></div>
+  </body>
+</html>

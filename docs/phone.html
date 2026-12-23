@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en" data-static-meta>
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https:; font-src 'self' data:; media-src 'self' blob: data:; connect-src 'self'; frame-src 'self'; worker-src 'self' blob:; manifest-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#090909" data-dark="#090909" data-light="#f3f4f7" />
+    <script src="../theme-init.js"></script>
+    <meta name="description" content="Open Nokbot from your phone with Tailscale, and choose what the phone may do." />
+    <link rel="icon" href="../favicon.png" type="image/png" />
+    <link rel="canonical" href="https://peculial.github.io/nokbot/docs/phone" />
+    <title>Your phone · Nokbot docs</title>
+    <script type="module" crossorigin src="../assets/uiLanguages-CdCJ1tCm.js"></script>
+    <script type="module" crossorigin src="../assets/styles-BmBpZOCg.js"></script>
+    <script type="module" crossorigin src="../assets/brand-CI3F1ffr.js"></script>
+    <script type="module" crossorigin src="../assets/SiteFooter-DoMnL0x4.js"></script>
+    <script type="module" crossorigin src="../assets/docs-entry-BO4X_wol.js"></script>
+    <link rel="stylesheet" crossorigin href="../assets/styles-CxAP8WaN.css">
+    <link rel="stylesheet" crossorigin href="../assets/SiteFooter-rjB0ETip.css">
+    <link rel="stylesheet" crossorigin href="../assets/docs-entry-CEj4gObq.css">
+  </head>
+  <body class="launch-site docs-site" data-base="../">
+    <a class="skip-link" href="#main">Skip to the text</a>
+    <div id="site-header"></div>
+    <div class="docs-layout">
+      <button class="docs-menu-button" type="button" aria-expanded="false" aria-controls="docs-sidebar">Menu</button>
+      <aside class="docs-sidebar" id="docs-sidebar" aria-label="Docs">
+        <div id="docs-search"></div>
+        <nav aria-label="Docs pages"><section><h2>Getting started</h2><ul><li><a href="./">What Nokbot is</a></li><li><a href="install.html">Install</a></li><li><a href="open-the-app.html">Open the app</a></li><li><a href="first-bot.html">Your first bot</a></li></ul></section><section><h2>Working with bots</h2><ul><li><a href="teams-and-groups.html">Teams, groups and projects</a></li><li><a href="harnesses.html">Agents and how to set them up</a></li><li><a href="approvals.html">Approvals and secrets</a></li><li><a href="watch-and-take-over.html">Watch and take over</a></li><li><a href="fan-out.html">Fan one job out</a></li><li><a href="models.html">Models and Grok</a></li></ul></section><section><h2>Computers</h2><ul><li><a href="computers.html">Computers</a></li><li><a href="sandboxes.html">Sandboxes</a></li></ul></section><section><h2>Everywhere</h2><ul><li><a href="phone.html" aria-current="page">Your phone</a></li><li><a href="terminal.html">The terminal</a></li></ul></section><section><h2>Connectors</h2><ul><li><a href="github.html">GitHub</a></li><li><a href="google-drive.html">Google Drive</a></li></ul></section><section><h2>Help</h2><ul><li><a href="troubleshooting.html">Troubleshooting</a></li></ul></section></nav>
+      </aside>
+      <main id="main" class="docs-main" tabindex="-1" data-source="phone.md">
+        <article class="docs-article">
+<h1>Your phone</h1>
+<h2 id="use-it-from-your-phone">Use it from your phone <a class="anchor" href="#use-it-from-your-phone" aria-label="Link to this section">#</a></h2>
+<p>Nokbot's layout adapts to a phone: a page button at the top, a dock of the page's views at the bottom, a full-screen thread and a bottom sheet for details.</p>
+<p>To open it from your phone without a Nokbot account or relay, use <a href="https://tailscale.com/download" rel="noopener noreferrer">Tailscale</a>:</p>
+<ol><li>Install Tailscale on the computer and on the phone, and sign in to the same account on both.</li><li>In the Tailscale admin console, turn on <strong>MagicDNS</strong> and <strong>HTTPS certificates</strong> (the DNS page), and allow <strong>Serve</strong> if it asks.</li><li>Run <code>nokbot ui --tailscale</code>. It prints a link that starts with <code>https://</code> and ends in <code>ts.net</code>. The phone can only <strong>watch</strong> with it; add <code>--scope control</code> (or <code>full</code>) to let it do more.</li><li>In the app, click <strong>Open on your phone</strong> in the sidebar, choose what the phone may do, and scan the QR code with your phone's camera. Your phone needs Tailscale on.</li></ol>
+<p>Each phone has its own link and its own scope: the link never carries the hub's own token, and it is shown once. The same list is under <strong>Open on your phone</strong> (remove a phone with the bin) and in <code>nokbot remote devices</code> (<code>nokbot remote revoke &lt;id&gt;</code> removes one). Only devices on your tailnet can reach the link, but anyone who has it gets what its scope allows, so don't share it. Ctrl-C stops the UI and unpublishes it.</p>
+<p>To install it as an app, use <strong>Add to Home Screen</strong>: in Safari, Share → Add to Home Screen; in Chrome, menu → Install app. On an iPhone the installed app starts empty, so open it and paste the link once into the box on the first screen. After that it opens full screen. If you restart <code>nokbot ui</code>, paste the new link the same way.</p>
+<p>Watching a computer's desktop and the 3D view are desktop-only.</p>
+<h2 id="what-a-phone-may-do">What a phone may do <a class="anchor" href="#what-a-phone-may-do" aria-label="Link to this section">#</a></h2>
+<ul><li><strong>Watch only:</strong> read bots and replies.</li><li><strong>Control bots:</strong> also start bots, reply, interrupt and close.</li><li><strong>Everything:</strong> also add computers and sandboxes and turn on auto-approve.</li></ul>
+        </article>
+        <nav class="docs-pager" aria-label="Previous and next page"><a class="prev" rel="prev" href="sandboxes.html"><span>Previous</span>Sandboxes</a><a class="next" rel="next" href="terminal.html"><span>Next</span>The terminal</a></nav>
+      </main>
+      <nav class="docs-toc" aria-label="On this page"><h2>On this page</h2><ul><li class="level-2"><a href="#use-it-from-your-phone">Use it from your phone</a></li><li class="level-2"><a href="#what-a-phone-may-do">What a phone may do</a></li></ul></nav>
+    </div>
+    <div id="site-footer"></div>
+  </body>
+</html>

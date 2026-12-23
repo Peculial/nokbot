@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en" data-static-meta>
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https:; font-src 'self' data:; media-src 'self' blob: data:; connect-src 'self'; frame-src 'self'; worker-src 'self' blob:; manifest-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#090909" data-dark="#090909" data-light="#f3f4f7" />
+    <script src="../theme-init.js"></script>
+    <meta name="description" content="Add a computer for bots to work on: an SSH machine, a Docker container or a WSL distro." />
+    <link rel="icon" href="../favicon.png" type="image/png" />
+    <link rel="canonical" href="https://peculial.github.io/nokbot/docs/computers" />
+    <title>Computers · Nokbot docs</title>
+    <script type="module" crossorigin src="../assets/uiLanguages-CdCJ1tCm.js"></script>
+    <script type="module" crossorigin src="../assets/styles-BmBpZOCg.js"></script>
+    <script type="module" crossorigin src="../assets/brand-CI3F1ffr.js"></script>
+    <script type="module" crossorigin src="../assets/SiteFooter-DoMnL0x4.js"></script>
+    <script type="module" crossorigin src="../assets/docs-entry-BO4X_wol.js"></script>
+    <link rel="stylesheet" crossorigin href="../assets/styles-CxAP8WaN.css">
+    <link rel="stylesheet" crossorigin href="../assets/SiteFooter-rjB0ETip.css">
+    <link rel="stylesheet" crossorigin href="../assets/docs-entry-CEj4gObq.css">
+  </head>
+  <body class="launch-site docs-site" data-base="../">
+    <a class="skip-link" href="#main">Skip to the text</a>
+    <div id="site-header"></div>
+    <div class="docs-layout">
+      <button class="docs-menu-button" type="button" aria-expanded="false" aria-controls="docs-sidebar">Menu</button>
+      <aside class="docs-sidebar" id="docs-sidebar" aria-label="Docs">
+        <div id="docs-search"></div>
+        <nav aria-label="Docs pages"><section><h2>Getting started</h2><ul><li><a href="./">What Nokbot is</a></li><li><a href="install.html">Install</a></li><li><a href="open-the-app.html">Open the app</a></li><li><a href="first-bot.html">Your first bot</a></li></ul></section><section><h2>Working with bots</h2><ul><li><a href="teams-and-groups.html">Teams, groups and projects</a></li><li><a href="harnesses.html">Agents and how to set them up</a></li><li><a href="approvals.html">Approvals and secrets</a></li><li><a href="watch-and-take-over.html">Watch and take over</a></li><li><a href="fan-out.html">Fan one job out</a></li><li><a href="models.html">Models and Grok</a></li></ul></section><section><h2>Computers</h2><ul><li><a href="computers.html" aria-current="page">Computers</a></li><li><a href="sandboxes.html">Sandboxes</a></li></ul></section><section><h2>Everywhere</h2><ul><li><a href="phone.html">Your phone</a></li><li><a href="terminal.html">The terminal</a></li></ul></section><section><h2>Connectors</h2><ul><li><a href="github.html">GitHub</a></li><li><a href="google-drive.html">Google Drive</a></li></ul></section><section><h2>Help</h2><ul><li><a href="troubleshooting.html">Troubleshooting</a></li></ul></section></nav>
+      </aside>
+      <main id="main" class="docs-main" tabindex="-1" data-source="computers.md">
+        <article class="docs-article">
+<h1>Computers</h1>
+<h2 id="add-computers">Add computers <a class="anchor" href="#add-computers" aria-label="Link to this section">#</a></h2>
+<p>Open <strong>Computers</strong> in the sidebar. A computer is where a bot works: where it runs commands and edits files. This page only sets computers up. To start a bot, go to <strong>New chat</strong> and pick the computer under <strong>Run on</strong>.</p>
+<p><strong>Your computers</strong> lists what you have; <strong>This device</strong> is always there. Below it, <strong>Add a computer</strong> gives two ways to add one.</p>
+<p><strong>Connect a computer you already have</strong> adds a machine that already exists. Pick how to reach it, fill in <strong>Name it</strong> (what you'll see under Run on) and <strong>Where it is</strong>, then press <strong>Add computer</strong>. Nokbot only saves how to reach it; nothing is installed until a bot runs there.</p>
+<div class="table"><table><thead><tr><th>Type</th><th>Where it is</th><th>Good for</th></tr></thead><tbody><tr><td>SSH</td><td><code>user@host</code> or a Tailscale name</td><td>a Mac mini, a VPS, any Linux box</td></tr><tr><td>Docker</td><td>container name</td><td>an existing dev container</td></tr><tr><td>WSL</td><td>distro name, e.g. <code>Ubuntu</code></td><td>Linux on a Windows PC</td></tr></tbody></table></div>
+<p><strong>Check</strong> shows whether a computer is reachable and which agents it has.</p>
+        </article>
+        <nav class="docs-pager" aria-label="Previous and next page"><a class="prev" rel="prev" href="models.html"><span>Previous</span>Models and Grok</a><a class="next" rel="next" href="sandboxes.html"><span>Next</span>Sandboxes</a></nav>
+      </main>
+      <nav class="docs-toc" aria-label="On this page"><h2>On this page</h2><ul><li class="level-2"><a href="#add-computers">Add computers</a></li></ul></nav>
+    </div>
+    <div id="site-footer"></div>
+  </body>
+</html>

@@ -24,4 +24,3 @@ You also need an agent such as Claude Code or Codex, signed in with your own acc
 
 - It is a beta: keep backups of anything that matters.
 - Bots run commands with your permissions. Leave auto-approve off unless they work in a sandbox.
-- Saving files to Google Drive needs [a one-time setup](GOOGLE_DRIVE.md).

@@ -4,20 +4,20 @@
     <meta charset="UTF-8" />
     <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https:; font-src 'self' data:; media-src 'self' blob: data:; connect-src 'self'; frame-src 'self'; worker-src 'self' blob:; manifest-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="theme-color" content="#090909" data-dark="#090909" data-light="#f3f4f7" />
+    <meta name="theme-color" content="#0a1017" data-dark="#0a1017" data-light="#eaeff5" />
     <script src="../theme-init.js"></script>
     <meta name="description" content="Give an agent a task: pick the computer, the agent and the model, send it, and dictate with the mic." />
     <link rel="icon" href="../favicon.png" type="image/png" />
     <link rel="canonical" href="https://peculial.github.io/nokbot/docs/first-bot" />
     <title>Your first bot · Nokbot docs</title>
-    <script type="module" crossorigin src="../assets/uiLanguages-CdCJ1tCm.js"></script>
-    <script type="module" crossorigin src="../assets/styles-BmBpZOCg.js"></script>
-    <script type="module" crossorigin src="../assets/brand-CI3F1ffr.js"></script>
-    <script type="module" crossorigin src="../assets/SiteFooter-DoMnL0x4.js"></script>
-    <script type="module" crossorigin src="../assets/docs-entry-BO4X_wol.js"></script>
-    <link rel="stylesheet" crossorigin href="../assets/styles-CxAP8WaN.css">
+    <script type="module" crossorigin src="../assets/uiLanguages--io3DLOF.js"></script>
+    <script type="module" crossorigin src="../assets/styles-CilklOCA.js"></script>
+    <script type="module" crossorigin src="../assets/brand-W7vs_ecf.js"></script>
+    <script type="module" crossorigin src="../assets/SiteFooter-CfRqDv9g.js"></script>
+    <script type="module" crossorigin src="../assets/docs-entry-DUdFRyqW.js"></script>
+    <link rel="stylesheet" crossorigin href="../assets/styles-B2Gvt0-m.css">
     <link rel="stylesheet" crossorigin href="../assets/SiteFooter-rjB0ETip.css">
-    <link rel="stylesheet" crossorigin href="../assets/docs-entry-CEj4gObq.css">
+    <link rel="stylesheet" crossorigin href="../assets/docs-entry-DL_egPoR.css">
   </head>
   <body class="launch-site docs-site" data-base="../">
     <a class="skip-link" href="#main">Skip to the text</a>
@@ -32,23 +32,20 @@
         <article class="docs-article">
 <h1>Your first bot</h1>
 <h2 id="give-an-agent-something-to-do">Give an agent something to do <a class="anchor" href="#give-an-agent-something-to-do" aria-label="Link to this section">#</a></h2>
-<ol><li>Type a task in the box. Or leave it empty and press <strong>Create</strong>: the bot is made (name, look, agent, model, folder and options as you picked them) and waits, idle, until you message it. Not with Auto or when fanning out.</li><li><strong>on this device ▾</strong> picks the computer. You can also type <code>@</code> in the message.</li><li><strong>Claude Code ▾</strong> picks the agent: Claude Code, Codex, Antigravity, OpenCode, or Shell for plain commands. Antigravity lists the models <code>agy models</code> says your account can use, and its reply shows up while it is written.</li><li><strong>Opus ▾</strong> picks the model: Opus, Sonnet or Haiku. Haiku is fastest for simple jobs. <strong>High ▾</strong> next to it sets how hard Claude thinks: Low, Medium, High, Extra high or Max. Both show only for Claude Code; other agents use their own defaults.</li><li>The <strong>mic</strong> dictates. Speech is transcribed on your Mac with whisper.cpp (see <a href="first-bot.html#dictation">Dictation</a>).</li><li>Press <strong>Enter</strong> or the arrow to send.</li></ol>
+<ol><li>Type a task in the box. Or leave it empty and press <strong>Create</strong>: the bot is made (name, look, agent, model, folder and options as you picked them) and waits, idle, until you message it. Not with Auto or when fanning out.</li><li><strong>on this device ▾</strong> picks the computer. You can also type <code>@</code> in the message.</li><li><strong>Claude Code ▾</strong> picks the agent: Claude Code, Codex, Antigravity, OpenCode, or Shell for plain commands. Antigravity lists the models <code>agy models</code> says your account can use, and its reply shows up while it is written.</li><li><strong>Opus ▾</strong> picks the model: Opus, Sonnet or Haiku. Haiku is fastest for simple jobs. <strong>High ▾</strong> next to it sets how hard Claude thinks: Low, Medium, High, Extra high or Max. Both show only for Claude Code; other agents use their own defaults.</li><li>The <strong>mic</strong> dictates. Speech is transcribed on your computer with whisper.cpp (see <a href="first-bot.html#dictation">Dictation</a>).</li><li>Press <strong>Enter</strong> or the arrow to send.</li></ol>
 <p>MCP servers and apps switched on in Connectors reach Antigravity bots too. Nokbot writes them as <code>clankie-…</code> entries in Antigravity's own config files on the bot's computer before each turn, so your own <code>agy</code> sessions there see them as well.</p>
 <p><code>/</code> gives quick prompts (<code>/test</code>, <code>/deps</code>, <code>/review</code>, <code>/browse</code>, <code>/disk</code>).</p>
 <p>Under the box:</p>
 <ul><li><strong>Auto-approve everything</strong> skips every permission prompt. Use it only on a computer you're happy for the agent to change freely. Sandboxes always auto-approve, because they're walled off from your files.</li><li><strong>Options</strong> → <strong>Work in /path</strong> runs the agent inside an existing folder, such as a repo.</li></ul>
 <h2 id="dictation">Dictation <a class="anchor" href="#dictation" aria-label="Link to this section">#</a></h2>
-<p>The mic records in the browser and transcribes on your Mac. Nothing goes to a cloud speech service. It needs:</p>
-<pre><code class="language-sh">brew install whisper-cpp ffmpeg
-mkdir -p ~/.nokbot/models
-curl -L -o ~/.nokbot/models/ggml-small.bin \
-  https://huggingface.co/ggerganov/whisper.cpp/resolve/main/ggml-small.bin</code></pre>
+<p>The mic records in the app and transcribes on your computer. Nothing goes to a cloud speech service.</p>
+<p>It is optional. Choose <strong>Install</strong> in the first-time setup, or later in <strong>Settings › System › Voice input</strong>, which also removes it. It downloads a speech model once (190 MB).</p>
 <p>The language is detected automatically. Click the mic again to stop recording.</p>
         </article>
         <nav class="docs-pager" aria-label="Previous and next page"><a class="prev" rel="prev" href="open-the-app.html"><span>Previous</span>Open the app</a><a class="next" rel="next" href="teams-and-groups.html"><span>Next</span>Teams, groups and projects</a></nav>
       </main>
       <nav class="docs-toc" aria-label="On this page"><h2>On this page</h2><ul><li class="level-2"><a href="#give-an-agent-something-to-do">Give an agent something to do</a></li><li class="level-2"><a href="#dictation">Dictation</a></li></ul></nav>
     </div>
-    <div id="site-footer"></div>
+    <div id="site-footer"></div>
   </body>
 </html>

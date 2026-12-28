@@ -1,6 +1,18 @@
+<div align="center">
+
+<img src="logo.png" alt="" width="96" height="96">
+
 # Nokbot
 
-One workspace for your coding agents and computers. Run Claude Code, Codex and others on your own machines, watch them work and take over when you want.
+One workspace for your coding agents and computers.
+
+**[Download](https://github.com/Peculial/nokbot/releases/latest)** · [Website](https://peculial.github.io/nokbot/) · [Docs](https://peculial.github.io/nokbot/docs/) · [Issues](https://github.com/Peculial/nokbot/issues)
+
+<img src="app.png" alt="Nokbot on a computer, with a chat with a bot, and the same chat on a phone" width="100%">
+
+</div>
+
+Run Claude Code, Codex and others on your own machines, watch them work and take over when you want.
 
 This repository holds the **downloads** and the **issue tracker**. The source code is not here.
 

@@ -4,15 +4,17 @@
 
 # Nokbot
 
-One workspace for your coding agents and computers.
+Bots that work on your computers, with the agents you already use.
 
 **[Download](https://github.com/Peculial/nokbot/releases/latest)** · [Website](https://peculial.github.io/nokbot/) · [Docs](https://peculial.github.io/nokbot/docs/) · [Issues](https://github.com/Peculial/nokbot/issues)
 
-<img src="app.png" alt="Nokbot on a computer, with a chat with a bot, and the same chat on a phone" width="100%">
+<img src="banner.png" alt="Get a helping hand with Nokbot: four robots, one each for Claude Code, Codex, Antigravity and OpenCode" width="100%">
 
 </div>
 
 Run Claude Code, Codex and others on your own machines, watch them work and take over when you want.
+
+<img src="app.png" alt="Nokbot on a computer, with a chat with a bot, and the same chat on a phone" width="100%">
 
 This repository holds the **downloads** and the **issue tracker**. The source code is not here.
 

@@ -1,1 +1,0 @@
-export{t as default,n as en,r as kaa}from"./Board-B24pUsqY.js";
